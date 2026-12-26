@@ -1,0 +1,4 @@
+Model,Test Accuracy (%)
+InceptionV3,79.48
+Xception,81.57
+Weighted Ensemble,81.69

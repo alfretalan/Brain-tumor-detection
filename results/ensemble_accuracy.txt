@@ -1,0 +1,4 @@
+Weighted Ensemble Test Accuracy: 81.69%
+InceptionV3 Weight: 0.60
+Xception Weight: 0.40
+Validation Accuracy: 90.06%

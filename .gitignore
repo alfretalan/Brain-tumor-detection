@@ -1,0 +1,42 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# Node.js
+node_modules/
+dist/
+
+# IDE and editor
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Model weights (large files)
+models/*.pth
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Ignore dataset images
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.nii
+*.nii.gz
