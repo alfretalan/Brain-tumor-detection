@@ -120,7 +120,7 @@ def _format_result(probabilities):
         "predicted_class": CLASSES[predicted.item()],
         "confidence": round(confidence.item() * 100, 2),
         "probabilities": {
-            label: round(prob.item() * 100, 2)
+            label: round(prob * 100, 2)
             for label, prob in zip(CLASSES, probs.tolist())
         },
     }
